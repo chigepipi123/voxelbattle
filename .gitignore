@@ -1,0 +1,7 @@
+.godot/
+build/
+logs/
+*.idsig
+*.tmp
+*.bak
+.DS_Store

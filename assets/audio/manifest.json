@@ -1,0 +1,359 @@
+{
+  "shot_ak": {
+    "file": "shot_ak.ogg",
+    "gain_db": 2.0,
+    "loop": false,
+    "source": "sks.wav @ Gunshot Sounds",
+    "license": "CC-BY 3.0"
+  },
+  "shot_m4": {
+    "file": "shot_m4.ogg",
+    "gain_db": -1.0,
+    "loop": false,
+    "source": "cz.wav @ Gunshot Sounds",
+    "license": "CC-BY 3.0"
+  },
+  "shot_smg": {
+    "file": "shot_smg.ogg",
+    "gain_db": -1.5,
+    "loop": false,
+    "source": "cz.wav @ Gunshot Sounds",
+    "license": "CC-BY 3.0"
+  },
+  "shot_lmg": {
+    "file": "shot_lmg.ogg",
+    "gain_db": 1.5,
+    "loop": false,
+    "source": "sks.wav @ Gunshot Sounds",
+    "license": "CC-BY 3.0"
+  },
+  "shot_sniper": {
+    "file": "shot_sniper.ogg",
+    "gain_db": 2.0,
+    "loop": false,
+    "source": "mosin.wav @ Gunshot Sounds",
+    "license": "CC-BY 3.0"
+  },
+  "shot_shotgun": {
+    "file": "shot_shotgun.ogg",
+    "gain_db": -1.5,
+    "loop": false,
+    "source": "shotty.wav @ Gunshot Sounds",
+    "license": "CC-BY 3.0"
+  },
+  "shot_pistol": {
+    "file": "shot_pistol.ogg",
+    "gain_db": -2.0,
+    "loop": false,
+    "source": "cz.wav @ Gunshot Sounds",
+    "license": "CC-BY 3.0"
+  },
+  "mg_tank": {
+    "file": "mg_tank.ogg",
+    "gain_db": 0.5,
+    "loop": false,
+    "source": "sks.wav @ Gunshot Sounds",
+    "license": "CC-BY 3.0"
+  },
+  "shot_rpg": {
+    "file": "shot_rpg.ogg",
+    "gain_db": 2.0,
+    "loop": false,
+    "source": "fw_02.ogg @ 25 CC0 bang / firework SFX",
+    "license": "CC0 1.0"
+  },
+  "cannon_tank": {
+    "file": "cannon_tank.ogg",
+    "gain_db": 2.0,
+    "loop": false,
+    "source": "cannon_02.ogg @ 25 CC0 bang / firework SFX",
+    "license": "CC0 1.0"
+  },
+  "explosion_small": {
+    "file": "explosion_small.ogg",
+    "gain_db": 2.0,
+    "loop": false,
+    "source": "bang_01.ogg @ 25 CC0 bang / firework SFX",
+    "license": "CC0 1.0"
+  },
+  "explosion_large": {
+    "file": "explosion_large.ogg",
+    "gain_db": 2.0,
+    "loop": false,
+    "source": "fw_04.ogg @ 25 CC0 bang / firework SFX",
+    "license": "CC0 1.0"
+  },
+  "grenade_bounce": {
+    "file": "grenade_bounce.ogg",
+    "gain_db": 1.5,
+    "loop": false,
+    "source": "impactPlate_light_000.ogg @ Impact Sounds",
+    "license": "CC0 1.0"
+  },
+  "mag_out": {
+    "file": "mag_out.ogg",
+    "gain_db": 2.0,
+    "loop": false,
+    "source": "reload.wav @ Handgun Reload Sound Effect",
+    "license": "CC0 1.0"
+  },
+  "mag_in": {
+    "file": "mag_in.ogg",
+    "gain_db": -3.5,
+    "loop": false,
+    "source": "gunreload1.wav @ Gun reload sounds",
+    "license": "CC0 1.0"
+  },
+  "bolt": {
+    "file": "bolt.ogg",
+    "gain_db": 0.0,
+    "loop": false,
+    "source": "reload.wav @ Handgun Reload Sound Effect",
+    "license": "CC0 1.0"
+  },
+  "bolt_close": {
+    "file": "bolt_close.ogg",
+    "gain_db": 2.0,
+    "loop": false,
+    "source": "equipment_clicks3.wav @ equipment clicks III",
+    "license": "CC0 1.0"
+  },
+  "pump": {
+    "file": "pump.ogg",
+    "gain_db": -1.0,
+    "loop": false,
+    "source": "Rack.mp3 @ Shotgun Reload Sound effects",
+    "license": "CC0 1.0"
+  },
+  "dry_fire": {
+    "file": "dry_fire.ogg",
+    "gain_db": 2.0,
+    "loop": false,
+    "source": "equipmentclicks.wav @ Equipment Clicks II",
+    "license": "CC0 1.0"
+  },
+  "rpg_load": {
+    "file": "rpg_load.ogg",
+    "gain_db": 2.5,
+    "loop": false,
+    "source": "equipment_clicks3.wav @ equipment clicks III",
+    "license": "CC0 1.0"
+  },
+  "hitmarker": {
+    "file": "hitmarker.ogg",
+    "gain_db": 1.0,
+    "loop": false,
+    "source": "tick_004.ogg @ Interface Sounds",
+    "license": "CC0 1.0"
+  },
+  "hit_metal": {
+    "file": "hit_metal.ogg",
+    "gain_db": 2.0,
+    "loop": false,
+    "source": "impactMetal_light_000.ogg @ Impact Sounds",
+    "license": "CC0 1.0"
+  },
+  "hit_wood": {
+    "file": "hit_wood.ogg",
+    "gain_db": 2.0,
+    "loop": false,
+    "source": "impactWood_light_000.ogg @ Impact Sounds",
+    "license": "CC0 1.0"
+  },
+  "hit_dirt": {
+    "file": "hit_dirt.ogg",
+    "gain_db": -2.0,
+    "loop": false,
+    "source": "impactSoft_medium_000.ogg @ Impact Sounds",
+    "license": "CC0 1.0"
+  },
+  "hit_stone": {
+    "file": "hit_stone.ogg",
+    "gain_db": 2.0,
+    "loop": false,
+    "source": "impactMining_000.ogg @ Impact Sounds",
+    "license": "CC0 1.0"
+  },
+  "hit_flesh": {
+    "file": "hit_flesh.ogg",
+    "gain_db": 1.0,
+    "loop": false,
+    "source": "impactPunch_medium_000.ogg @ Impact Sounds",
+    "license": "CC0 1.0"
+  },
+  "step_dirt": {
+    "file": "step_dirt.ogg",
+    "gain_db": 2.0,
+    "loop": false,
+    "source": "footstep_grass_000.ogg @ Impact Sounds",
+    "license": "CC0 1.0"
+  },
+  "step_stone": {
+    "file": "step_stone.ogg",
+    "gain_db": -0.5,
+    "loop": false,
+    "source": "footstep_concrete_000.ogg @ Impact Sounds",
+    "license": "CC0 1.0"
+  },
+  "jump": {
+    "file": "jump.ogg",
+    "gain_db": -6.0,
+    "loop": false,
+    "source": "impactSoft_medium_001.ogg @ Impact Sounds",
+    "license": "CC0 1.0"
+  },
+  "land": {
+    "file": "land.ogg",
+    "gain_db": -2.0,
+    "loop": false,
+    "source": "impactSoft_heavy_000.ogg @ Impact Sounds",
+    "license": "CC0 1.0"
+  },
+  "ui_click": {
+    "file": "ui_click.ogg",
+    "gain_db": 2.5,
+    "loop": false,
+    "source": "click_001.ogg @ Interface Sounds",
+    "license": "CC0 1.0"
+  },
+  "ui_hover": {
+    "file": "ui_hover.ogg",
+    "gain_db": -6.0,
+    "loop": false,
+    "source": "toggle_002.ogg @ Interface Sounds",
+    "license": "CC0 1.0"
+  },
+  "ui_confirm": {
+    "file": "ui_confirm.ogg",
+    "gain_db": -6.0,
+    "loop": false,
+    "source": "confirmation_001.ogg @ Interface Sounds",
+    "license": "CC0 1.0"
+  },
+  "ui_back": {
+    "file": "ui_back.ogg",
+    "gain_db": 2.0,
+    "loop": false,
+    "source": "back_001.ogg @ Interface Sounds",
+    "license": "CC0 1.0"
+  },
+  "capture_tick": {
+    "file": "capture_tick.ogg",
+    "gain_db": 2.0,
+    "loop": false,
+    "source": "pluck_001.ogg @ Interface Sounds",
+    "license": "CC0 1.0"
+  },
+  "capture_done": {
+    "file": "capture_done.ogg",
+    "gain_db": -2.0,
+    "loop": false,
+    "source": "confirmation_003.ogg @ Interface Sounds",
+    "license": "CC0 1.0"
+  },
+  "enemy_capture": {
+    "file": "enemy_capture.ogg",
+    "gain_db": 1.5,
+    "loop": false,
+    "source": "error_003.ogg @ Interface Sounds",
+    "license": "CC0 1.0"
+  },
+  "victory": {
+    "file": "victory.ogg",
+    "gain_db": 2.0,
+    "loop": false,
+    "source": "Win sound.wav @ Win sound effect",
+    "license": "CC0 1.0"
+  },
+  "defeat": {
+    "file": "defeat.ogg",
+    "gain_db": 0.5,
+    "loop": false,
+    "source": "error_005.ogg @ Interface Sounds",
+    "license": "CC0 1.0"
+  },
+  "respawn": {
+    "file": "respawn.ogg",
+    "gain_db": 2.0,
+    "loop": false,
+    "source": "spell_01.ogg @ 80 CC0 RPG SFX",
+    "license": "CC0 1.0"
+  },
+  "heal": {
+    "file": "heal.ogg",
+    "gain_db": 2.0,
+    "loop": false,
+    "source": "spell_02.ogg @ 80 CC0 RPG SFX",
+    "license": "CC0 1.0"
+  },
+  "ammo_pickup": {
+    "file": "ammo_pickup.ogg",
+    "gain_db": 2.0,
+    "loop": false,
+    "source": "item_coins_01.ogg @ 80 CC0 RPG SFX",
+    "license": "CC0 1.0"
+  },
+  "hurt": {
+    "file": "hurt.ogg",
+    "gain_db": -1.5,
+    "loop": false,
+    "source": "creature_hurt_01.ogg @ 80 CC0 RPG SFX",
+    "license": "CC0 1.0"
+  },
+  "death": {
+    "file": "death.ogg",
+    "gain_db": -2.5,
+    "loop": false,
+    "source": "creature_die_01.ogg @ 80 CC0 RPG SFX",
+    "license": "CC0 1.0"
+  },
+  "tank_engine": {
+    "file": "tank_engine.ogg",
+    "gain_db": -6.0,
+    "loop": true,
+    "source": "engine_heavy_loop_0.wav @ Engine-loop heavy vehicle/tank",
+    "license": "CC-BY 3.0"
+  },
+  "tank_engine_start": {
+    "file": "tank_engine_start.ogg",
+    "gain_db": -5.0,
+    "loop": false,
+    "source": "engine_heavy_loop_0.wav (edit) @ Engine-loop heavy vehicle/tank",
+    "license": "CC-BY 3.0"
+  },
+  "round_start": {
+    "file": "round_start.ogg",
+    "gain_db": -1.5,
+    "loop": false,
+    "source": "bong_001.ogg + confirmation_002.ogg @ Interface Sounds",
+    "license": "CC0 1.0"
+  },
+  "amb_wind": {
+    "file": "amb_wind.ogg",
+    "gain_db": 0.0,
+    "loop": true,
+    "source": "Wind.ogg @ Wind",
+    "license": "CC0 1.0"
+  },
+  "amb_rain": {
+    "file": "amb_rain.ogg",
+    "gain_db": 0.0,
+    "loop": true,
+    "source": "1.ogg @ Rain (loopable)",
+    "license": "CC0 1.0"
+  },
+  "amb_fire": {
+    "file": "amb_fire.ogg",
+    "gain_db": 5.0,
+    "loop": true,
+    "source": "fire.wav @ Fireplace Sound loop",
+    "license": "CC0 1.0"
+  },
+  "amb_battle": {
+    "file": "amb_battle.ogg",
+    "gain_db": 6.0,
+    "loop": true,
+    "source": "Wind.ogg (IgnasD) + 25-CC0-bang: cannon_02, bang_06, fw_04, bang_01, cannon_05, cannon_04 (rubberduck)",
+    "license": "CC0 1.0"
+  }
+}
